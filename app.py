@@ -793,7 +793,10 @@ def google_verify():
 
 @app.route('/googlef4bec30fab421823.html')
 def google_verification():
-    return send_from_directory('static', 'googlef4bec30fab421823.html')
+    return send_from_directory(
+        os.path.join(app.root_path, 'public'),
+        'googlef4bec30fab421823.html'
+    )
 
 # ══════════════════════════════════════════════════════════════════════════
 # ADMIN ROUTES
