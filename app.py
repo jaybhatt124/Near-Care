@@ -791,6 +791,10 @@ def privacy():
 def google_verify():
     return send_from_directory('static', 'googled9800b71f7eecc9c.html')
 
+@app.route('/googlef4bec30fab421823.html')
+def google_verification():
+    return send_from_directory('static', 'googlef4bec30fab421823.html')
+
 # ══════════════════════════════════════════════════════════════════════════
 # ADMIN ROUTES
 # ══════════════════════════════════════════════════════════════════════════
